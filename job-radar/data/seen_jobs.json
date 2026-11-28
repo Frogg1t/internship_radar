@@ -736,6 +736,14 @@
       "title": "Backoffice Assistenz Finance",
       "url": "https://jobs.koenig.solutions/o/backoffice-assistenz-finance"
     },
+    "19ae5ba9747d66d78b5a3acb": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-11-28T23:03:13.860498+00:00",
+      "last_seen": "2026-11-28T23:03:13.860498+00:00",
+      "notified": false,
+      "title": "Buchhaltung in Wien 11. Bezirk (Simmering)",
+      "url": "https://www.karriere.at/jobs/buchhaltung/wien-11-bezirk-simmering"
+    },
     "1a01e134e25e28851853b2d8": {
       "company_id": "karriere-at-2",
       "first_seen": "2026-11-26T15:55:44.312064+00:00",
@@ -2856,6 +2864,14 @@
       "title": "Python in Leonding",
       "url": "https://www.karriere.at/jobs/python/leonding"
     },
+    "6551fcac98160842323150f7": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-11-28T23:03:13.860564+00:00",
+      "last_seen": "2026-11-28T23:03:13.860564+00:00",
+      "notified": false,
+      "title": "Head of in Weiz",
+      "url": "https://www.karriere.at/jobs/head-of/weiz"
+    },
     "65c43e330e50f259097c804d": {
       "company_id": "incert",
       "first_seen": "2026-11-25T16:33:17.340134+00:00",
@@ -4560,6 +4576,14 @@
       "title": "SAP Senior Consultant Basis",
       "url": "https://jobs.koenig.solutions/o/sap-senior-consultant-basis-8"
     },
+    "a0e94b85f68fa706a513f796": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-11-28T23:03:13.860044+00:00",
+      "last_seen": "2026-11-28T23:03:13.860044+00:00",
+      "notified": false,
+      "title": "Erste Bank Teilzeit in Wien",
+      "url": "https://www.karriere.at/jobs/erste-bank-teilzeit/wien"
+    },
     "a18fc5389a92b88925b47788": {
       "company_id": "karriere-at-1",
       "first_seen": "2026-11-25T16:11:43.243646+00:00",
@@ -4647,6 +4671,14 @@
       "notified": false,
       "title": "Full Stack Developer C# / Vue.js – Fokus Backend Marchtrenk, Austria Development / Software / IT Experienced Professionals",
       "url": "https://www.tgw-group.com/en/career/jobs/detail/full-stack-developer-c-vuejs-fokus-backend-888"
+    },
+    "a61ea0d4d48ca4f1e07e97b2": {
+      "company_id": "ivm",
+      "first_seen": "2026-11-28T23:03:13.707858+00:00",
+      "last_seen": "2026-11-28T23:03:13.707858+00:00",
+      "notified": false,
+      "title": "MSR-Projekttechniker*in (m/w/d) ab € 3.300,- Linz Vollzeit",
+      "url": "https://jobs.ivm.at/de/jobs/msr-projekttechniker-in-m-w-d-b6bfb154-7c91-4341-a552-961add7b9658"
     },
     "a64e8b9c926cdaf9e1dce2fe": {
       "company_id": "liwest",
@@ -5199,6 +5231,14 @@
       "notified": false,
       "title": "Controls Commissioning Technician Grand Rapids, Michigan Installation / Commissioning Experienced Professionals",
       "url": "https://www.tgw-group.com/en/career/jobs/detail/controls-commissioning-technician"
+    },
+    "ba03a258707028113d8eee1e": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-11-28T23:03:13.860260+00:00",
+      "last_seen": "2026-11-28T23:03:13.860260+00:00",
+      "notified": false,
+      "title": "Kindergarten Köchin",
+      "url": "https://www.karriere.at/jobs/kindergarten-k%C3%B6chin"
     },
     "ba1500d9042083cfab0277a6": {
       "company_id": "karriere-at-2",
@@ -7241,6 +7281,6 @@
       "url": "https://www.karriere.at/jobs/salzburg"
     }
   },
-  "last_run": "2026-11-28T14:40:34.157283+00:00",
+  "last_run": "2026-11-28T23:03:13.871045+00:00",
   "version": 1
 }
