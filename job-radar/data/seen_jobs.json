@@ -336,6 +336,14 @@
       "title": "Vertrieb Siemens",
       "url": "https://www.karriere.at/jobs/vertrieb-siemens"
     },
+    "0936eb09197fa12d37800b38": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-05T23:33:48.087959+00:00",
+      "last_seen": "2026-12-05T23:33:48.087959+00:00",
+      "notified": false,
+      "title": "Bauleiter in Graz und Umgebung",
+      "url": "https://www.karriere.at/jobs/bauleiter/graz-und-umgebung"
+    },
     "093790d072270c81361a85fa": {
       "company_id": "eurofunk",
       "first_seen": "2026-11-27T15:44:51.152398+00:00",
@@ -1439,6 +1447,14 @@
       "notified": false,
       "title": "Cyber Security Operations Expert - SOC (m/w/d)",
       "url": "https://www.karriere.at/jobs/7918091"
+    },
+    "255c0e8f0d9c6f90d0ae8e91": {
+      "company_id": "ivm",
+      "first_seen": "2026-12-05T23:33:47.969105+00:00",
+      "last_seen": "2026-12-05T23:33:47.969105+00:00",
+      "notified": false,
+      "title": "Obermonteur*in (m/w/d) Elektrotechnik ab € 3.500,- Wien Vollzeit",
+      "url": "https://jobs.ivm.at/de/jobs/obermonteur-in-m-w-d-9b187669-ae9f-4931-88f0-836b319d0f4c"
     },
     "257a86afbf85d05d3cc237de": {
       "company_id": "karriere-at-2",
@@ -2551,6 +2567,14 @@
       "notified": true,
       "title": "Internship - Software Developer for Test Engineering (f/m/div)",
       "url": "https://www.karriere.at/jobs/7897828"
+    },
+    "48f6e784712440dc0ba89e08": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-05T23:33:48.088133+00:00",
+      "last_seen": "2026-12-05T23:33:48.088133+00:00",
+      "notified": false,
+      "title": "Customer Relationship Manager",
+      "url": "https://www.karriere.at/jobs/customer-relationship-manager"
     },
     "4920f24a8fe22c5b58280a1a": {
       "company_id": "bosch-at",
@@ -4016,6 +4040,14 @@
       "title": "Compliance Specialist (m/w/d)",
       "url": "https://www.stiwa.com/karriere/offene-stellen/detail/compliance-specialist-mwd"
     },
+    "76294ba827d929a0ed45de33": {
+      "company_id": "hofer-kg",
+      "first_seen": "2026-12-05T23:33:48.087783+00:00",
+      "last_seen": "2026-12-05T23:33:48.087783+00:00",
+      "notified": false,
+      "title": "Einkaufsassistenz Hofer",
+      "url": "https://www.karriere.at/jobs/einkaufsassistenz-hofer"
+    },
     "7633e6b3ecc3304a084281c1": {
       "company_id": "infineon-at",
       "first_seen": "2026-11-27T15:44:51.176155+00:00",
@@ -4583,6 +4615,14 @@
       "notified": false,
       "title": "SAP Projektassistenz",
       "url": "https://jobs.koenig.solutions/o/sap-projektassistenz-1"
+    },
+    "82d56ee9b2294929a5198b0d": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-05T23:33:48.087612+00:00",
+      "last_seen": "2026-12-05T23:33:48.087612+00:00",
+      "notified": false,
+      "title": "System Administrator in Linz",
+      "url": "https://www.karriere.at/jobs/system-administrator/linz"
     },
     "831ee0f9aeb5b2da777f078a": {
       "company_id": "oberbank",
@@ -6472,6 +6512,14 @@
       "title": "SAP Senior Consultant mit Schwerpunkt BI",
       "url": "https://jobs.koenig.solutions/o/sap-senior-consultant-mit-schwerpunkt-bi-6"
     },
+    "c0639b647d8cb623cb485d00": {
+      "company_id": "ivm",
+      "first_seen": "2026-12-05T23:33:47.969393+00:00",
+      "last_seen": "2026-12-05T23:33:47.969393+00:00",
+      "notified": false,
+      "title": "Projektmanager*in Intralogistik (m/w/d) Internationale Baustellenprojekte von 4.200 bis 5.600 Euro Graz Vollzeit",
+      "url": "https://jobs.ivm.at/de/jobs/projektmanager-in-intralogistik-m-w-d"
+    },
     "c0916695cbf4fa5b81963316": {
       "company_id": "delfort",
       "first_seen": "2026-11-25T16:11:43.215654+00:00",
@@ -8064,6 +8112,14 @@
       "title": "Werkstudent/-in im Bereich SAP®",
       "url": "https://jobs.koenig.solutions/o/werkstudent-in-im-bereich-sap-3"
     },
+    "f1ba7cc05e9ca14db79fe11b": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-05T23:33:48.087413+00:00",
+      "last_seen": "2026-12-05T23:33:48.087413+00:00",
+      "notified": false,
+      "title": "Mechatronik in Deutschlandsberg",
+      "url": "https://www.karriere.at/jobs/mechatronik/deutschlandsberg"
+    },
     "f222c2d95ba725c351ef50e7": {
       "company_id": "koenig-solutions",
       "first_seen": "2026-11-25T16:33:17.361566+00:00",
@@ -8641,6 +8697,6 @@
       "url": "https://www.karriere.at/jobs/salzburg"
     }
   },
-  "last_run": "2026-12-05T14:49:23.983713+00:00",
+  "last_run": "2026-12-05T23:33:48.096316+00:00",
   "version": 1
 }
