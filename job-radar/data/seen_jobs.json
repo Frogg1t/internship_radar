@@ -456,6 +456,14 @@
       "title": "Werkstudent IT",
       "url": "https://www.karriere.at/jobs/werkstudent-it"
     },
+    "0c7753bf299ca3cfc3d1a29e": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-05T14:49:23.973014+00:00",
+      "last_seen": "2026-12-05T14:49:23.973014+00:00",
+      "notified": false,
+      "title": "Techniker in Salzkammergut",
+      "url": "https://www.karriere.at/jobs/techniker/salzkammergut"
+    },
     "0c79176be204832e098a2d40": {
       "company_id": "karriere-at-1",
       "first_seen": "2026-11-30T17:37:44.939824+00:00",
@@ -1176,6 +1184,14 @@
       "title": "EY Law – Pelzmann Gall Größ Rechtsanwälte",
       "url": "https://www.karriere.at/f/ey-law"
     },
+    "1fe8829f2cf7ad4dec60a099": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-05T14:49:23.972786+00:00",
+      "last_seen": "2026-12-05T14:49:23.972786+00:00",
+      "notified": false,
+      "title": "Java Developer Raiffeisen",
+      "url": "https://www.karriere.at/jobs/java-developer-raiffeisen"
+    },
     "200f22e1a8b7cf80feeeb8de": {
       "company_id": "stiwa",
       "first_seen": "2026-11-25T16:33:17.406085+00:00",
@@ -1367,6 +1383,14 @@
       "notified": false,
       "title": "SAP Senior Consultant für SAP S/4HANA",
       "url": "https://jobs.koenig.solutions/o/sap-senior-consultant-fur-sap-s4hana-8"
+    },
+    "239ffe37187306a48d609011": {
+      "company_id": "ivm",
+      "first_seen": "2026-12-05T14:49:23.812881+00:00",
+      "last_seen": "2026-12-05T14:49:23.812881+00:00",
+      "notified": false,
+      "title": "Automatisierungstechniker*in (m/w/d) Gebäudetechnik ab € 3.400,- Wien Vollzeit",
+      "url": "https://jobs.ivm.at/de/jobs/automatisierungstechniker-in-m-w-d-1c1a6c11-5a16-4098-b352-8b43c12a114c"
     },
     "23b5f81b4557a62eb8785b7b": {
       "company_id": "karriere-at-2",
@@ -1655,6 +1679,14 @@
       "notified": false,
       "title": "Treasury Spezialist:in (w/m/d) - Geschäftsstellenbetreuung",
       "url": "https://www.oberbank.at/jobs/treasury-spezialist-in-geschaeftsstellenbetreuung-18105"
+    },
+    "2be407496f93ededb5e11daa": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-05T14:49:23.972101+00:00",
+      "last_seen": "2026-12-05T14:49:23.972101+00:00",
+      "notified": false,
+      "title": "Projektmanagement in Graz und Umgebung",
+      "url": "https://www.karriere.at/jobs/projektmanagement/graz-und-umgebung"
     },
     "2c00a0e9143d14c7f5b2edbe": {
       "company_id": "koenig-solutions",
@@ -2943,6 +2975,14 @@
       "notified": false,
       "title": "Senior Project Manager Grand Rapids, Michigan Project Management Experienced Professionals",
       "url": "https://www.tgw-group.com/en/career/jobs/detail/senior-project-manager-3"
+    },
+    "577897c508c428cd637f5af1": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-05T14:49:23.972546+00:00",
+      "last_seen": "2026-12-05T14:49:23.972546+00:00",
+      "notified": false,
+      "title": "Instandhaltung Post",
+      "url": "https://www.karriere.at/jobs/instandhaltung-post"
     },
     "57abfda916a1d1f25def41be": {
       "company_id": "tgw-logistics",
@@ -5712,6 +5752,14 @@
       "title": "Administration in Deutschlandsberg (Bezirk)",
       "url": "https://www.karriere.at/jobs/administration/deutschlandsberg-bezirk"
     },
+    "ab5905a467825c9bb7a2b03f": {
+      "company_id": "brp-rotax",
+      "first_seen": "2026-12-05T14:49:23.776453+00:00",
+      "last_seen": "2026-12-05T14:49:23.776453+00:00",
+      "notified": false,
+      "title": "6 Jobs",
+      "url": "https://www.karriere.at/b/scheuch"
+    },
     "ab6f604c41d371927da115a8": {
       "company_id": "brp-rotax",
       "first_seen": "2026-11-25T16:33:17.306147+00:00",
@@ -7512,6 +7560,14 @@
       "title": "Analytics Engineer (m/w/d) — BI & Data Products",
       "url": "https://www.karriere.at/jobs/10040106"
     },
+    "e3c0ba54a3ba0ad1f77764b1": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-05T14:49:23.972327+00:00",
+      "last_seen": "2026-12-05T14:49:23.972327+00:00",
+      "notified": false,
+      "title": "Ikea in Tirol",
+      "url": "https://www.karriere.at/jobs/ikea/tirol"
+    },
     "e4211cec1a7e836a44e004ae": {
       "company_id": "tgw-logistics",
       "first_seen": "2026-11-25T16:33:17.480162+00:00",
@@ -8585,6 +8641,6 @@
       "url": "https://www.karriere.at/jobs/salzburg"
     }
   },
-  "last_run": "2026-12-04T19:59:56.502236+00:00",
+  "last_run": "2026-12-05T14:49:23.983713+00:00",
   "version": 1
 }
