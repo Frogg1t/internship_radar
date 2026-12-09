@@ -1792,6 +1792,14 @@
       "title": "Ferialaushilfe Niederösterreich und Burgenland (w/m/d) - Sommer 2027",
       "url": "https://www.oberbank.at/jobs/ferialaushilfe-niederoesterreich-und-burgenland-sommer-2027-17834"
     },
+    "2cb97efbc52e7d86ca7b0584": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-09T02:59:09.288385+00:00",
+      "last_seen": "2026-12-09T02:59:09.288385+00:00",
+      "notified": false,
+      "title": "Entwicklungskonstruktion",
+      "url": "https://www.karriere.at/jobs/entwicklungskonstruktion"
+    },
     "2cdf8681ad3491c63d94733b": {
       "company_id": "karriere-at-2",
       "first_seen": "2026-11-27T01:14:50.623929+00:00",
@@ -2904,6 +2912,14 @@
       "title": "Solution Consultant (w/m/d) München",
       "url": "https://www.fabasoft.com/de/karriere/jobs/solution-consultant"
     },
+    "512a73df4845ab11cd74a56d": {
+      "company_id": "alpla",
+      "first_seen": "2026-12-09T02:59:09.288504+00:00",
+      "last_seen": "2026-12-09T02:59:09.288504+00:00",
+      "notified": false,
+      "title": "Materialplaner",
+      "url": "https://www.karriere.at/jobs/materialplaner"
+    },
     "5145596dcd1147216289eb06": {
       "company_id": "karriere-at-2",
       "first_seen": "2026-12-06T23:43:01.185362+00:00",
@@ -3944,6 +3960,14 @@
       "title": "LEHRE APPLIKATIONSENTWICKLUNG - CODING (m/w/d)",
       "url": "https://chancen.eurofunk.com/LEHRE-APPLIKATIONSENTWICKLUNG-CODING-mwd-de-j450.html"
     },
+    "6e5d209165e5e057c6313dd3": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-09T02:59:09.288073+00:00",
+      "last_seen": "2026-12-09T02:59:09.288073+00:00",
+      "notified": false,
+      "title": "Oe24 in Wien",
+      "url": "https://www.karriere.at/jobs/oe24/wien"
+    },
     "6e645119841a5c6f6e5f013c": {
       "company_id": "fill",
       "first_seen": "2026-11-25T16:33:17.329265+00:00",
@@ -3951,6 +3975,14 @@
       "notified": false,
       "title": "Konstrukteur In Maschinenbau",
       "url": "https://www.fill.co.at/de/karriere/entdecke-deinen-job-bei-fill/konstrukteur-in-maschinenbau"
+    },
+    "6e651189ea741f01a0b125f3": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-09T02:59:09.288643+00:00",
+      "last_seen": "2026-12-09T02:59:09.288643+00:00",
+      "notified": false,
+      "title": "Geschäftsführer in Mödling",
+      "url": "https://www.karriere.at/jobs/gesch%C3%A4ftsf%C3%BChrer/m%C3%B6dling"
     },
     "6e915da2872380b7b1ce159d": {
       "company_id": "karriere-at-2",
@@ -5703,6 +5735,14 @@
       "notified": false,
       "title": "Jobdetails anzeigen",
       "url": "https://www.oberbank.at/jobs/immobilienmakler-in-18402"
+    },
+    "a2684c902a3c3aa80e3d60d5": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-09T02:59:09.288256+00:00",
+      "last_seen": "2026-12-09T02:59:09.288256+00:00",
+      "notified": false,
+      "title": "30 Stunden in Klagenfurt Land (Bezirk)",
+      "url": "https://www.karriere.at/jobs/30-stunden/klagenfurt-land-bezirk"
     },
     "a32269d446d31b4b3c6751d5": {
       "company_id": "tgw-logistics",
@@ -9073,6 +9113,6 @@
       "url": "https://www.karriere.at/jobs/salzburg"
     }
   },
-  "last_run": "2026-12-08T17:21:21.138495+00:00",
+  "last_run": "2026-12-09T02:59:09.294772+00:00",
   "version": 1
 }
