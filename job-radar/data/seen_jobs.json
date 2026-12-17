@@ -1552,6 +1552,14 @@
       "title": "Project Engineer Sales Manager Ndt Systems",
       "url": "https://www.fill.co.at/de/karriere/entdecke-deinen-job-bei-fill/project-engineer-sales-manager-ndt-systems"
     },
+    "22470cb7883404449764acb6": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-17T21:35:32.193504+00:00",
+      "last_seen": "2026-12-17T21:35:32.193504+00:00",
+      "notified": false,
+      "title": "HTL Praktika Bautechnik",
+      "url": "https://www.karriere.at/jobs/htl-praktika-bautechnik"
+    },
     "22621de8046013515832e2d4": {
       "company_id": "koenig-solutions",
       "first_seen": "2026-11-25T16:33:17.366593+00:00",
@@ -6112,6 +6120,14 @@
       "title": "Initiativ bewerben!",
       "url": "https://solvistas-gmbh.onlyfy.jobs/application/de/apply/02dnt7y387s8fs3fa5szk4l9spke5w9"
     },
+    "95f5c8eeb01641f1c7c36847": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-17T21:35:32.192808+00:00",
+      "last_seen": "2026-12-17T21:35:32.192808+00:00",
+      "notified": false,
+      "title": "Python in Gleisdorf",
+      "url": "https://www.karriere.at/jobs/python/gleisdorf"
+    },
     "9667410a838ca49d09b393b4": {
       "company_id": "bosch-at",
       "first_seen": "2026-11-25T16:33:17.302533+00:00",
@@ -7176,6 +7192,14 @@
       "title": "SAP Senior Consultant mit Schwerpunkt SAP MDM",
       "url": "https://jobs.koenig.solutions/o/sap-senior-consultant-mit-schwerpunkt-sap-mdm-3"
     },
+    "b2ad9c1b18ceec5ddb7b3a9b": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-17T21:35:32.193264+00:00",
+      "last_seen": "2026-12-17T21:35:32.193264+00:00",
+      "notified": false,
+      "title": "Ingenieur in Murtal (Bezirk)",
+      "url": "https://www.karriere.at/jobs/ingenieur/murtal-bezirk"
+    },
     "b35a12741fe5d51da805b2ff": {
       "company_id": "karriere-at-2",
       "first_seen": "2026-11-25T16:11:43.255528+00:00",
@@ -7560,6 +7584,14 @@
       "title": "Graz ,",
       "url": "https://www.karriere.at/jobs/graz"
     },
+    "bc0d26a229d39be124f7266d": {
+      "company_id": "tgw-logistics",
+      "first_seen": "2026-12-17T21:35:32.089608+00:00",
+      "last_seen": "2026-12-17T21:35:32.089608+00:00",
+      "notified": false,
+      "title": "Vice President of Business Development Grand Rapids, Michigan Sales Experienced Professionals",
+      "url": "https://www.tgw-group.com/en/career/jobs/detail/vice-president-of-business-development"
+    },
     "bc48cd099ac369976509b885": {
       "company_id": "stiwa",
       "first_seen": "2026-11-25T16:33:17.406628+00:00",
@@ -7927,6 +7959,14 @@
       "notified": false,
       "title": "HKLS MSR Techniker",
       "url": "https://www.karriere.at/jobs/hkls-msr-techniker"
+    },
+    "c5f847c8d2d1b71dc90a6184": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-17T21:35:32.193029+00:00",
+      "last_seen": "2026-12-17T21:35:32.193029+00:00",
+      "notified": false,
+      "title": "Pharmaselect",
+      "url": "https://www.karriere.at/jobs/pharmaselect"
     },
     "c5f8e570ec7ca920c1067c3a": {
       "company_id": "karriere-at-2",
@@ -10304,6 +10344,14 @@
       "title": "SAP-Trainee",
       "url": "https://jobs.koenig.solutions/o/sap-trainee-11"
     },
+    "fc6314d30ea7ea691e3390fb": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-17T21:35:32.193750+00:00",
+      "last_seen": "2026-12-17T21:35:32.193750+00:00",
+      "notified": false,
+      "title": "20 Stunden in Oberndorf bei Salzburg",
+      "url": "https://www.karriere.at/jobs/20-stunden/oberndorf-bei-salzburg"
+    },
     "fc69cc766ceb7c1f6edc8785": {
       "company_id": "karriere-at-2",
       "first_seen": "2026-12-16T23:38:24.221887+00:00",
@@ -10481,6 +10529,6 @@
       "url": "https://www.karriere.at/jobs/salzburg"
     }
   },
-  "last_run": "2026-12-17T17:42:07.590354+00:00",
+  "last_run": "2026-12-17T21:35:32.203411+00:00",
   "version": 1
 }
