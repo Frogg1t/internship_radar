@@ -3752,6 +3752,14 @@
       "title": "Product Manager (f/m/div)",
       "url": "https://www.karriere.at/jobs/7897786"
     },
+    "5bad95045a12cc74b26f7ef9": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-18T21:23:51.936729+00:00",
+      "last_seen": "2026-12-18T21:23:51.936729+00:00",
+      "notified": false,
+      "title": "Sport Lehre in Wien",
+      "url": "https://www.karriere.at/jobs/sport-lehre/wien"
+    },
     "5c0c155e8071abb0c26ea1d8": {
       "company_id": "alpla",
       "first_seen": "2026-11-25T16:33:17.289388+00:00",
@@ -4503,6 +4511,14 @@
       "notified": true,
       "title": "Internship - AMS System-Level Simulation and AI Automation (f/m/div)",
       "url": "https://www.karriere.at/jobs/7915466"
+    },
+    "6dc5d3d98b6878a21096afd2": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-18T21:23:51.937442+00:00",
+      "last_seen": "2026-12-18T21:23:51.937442+00:00",
+      "notified": false,
+      "title": "IT Techniker in Bruck an der Leitha (Bezirk)",
+      "url": "https://www.karriere.at/jobs/it-techniker/bruck-an-der-leitha-bezirk"
     },
     "6dcd24f5e692108293ef596f": {
       "company_id": "land-ooe",
@@ -9704,6 +9720,14 @@
       "title": "Internship - High Speed and RF LAB Validation Engineer in Development Center (f/m/div)",
       "url": "https://www.karriere.at/jobs/7897870"
     },
+    "e9293e58ab16f6c18ad989b4": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-18T21:23:51.936964+00:00",
+      "last_seen": "2026-12-18T21:23:51.936964+00:00",
+      "notified": false,
+      "title": "Verwaltung in Spittal an der Drau (Bezirk)",
+      "url": "https://www.karriere.at/jobs/verwaltung/spittal-an-der-drau-bezirk"
+    },
     "e94721508bb1912f78841cce": {
       "company_id": "ivm",
       "first_seen": "2026-12-12T21:11:31.789330+00:00",
@@ -9743,6 +9767,14 @@
       "notified": false,
       "title": "19 Jobs",
       "url": "https://www.karriere.at/b/steierm%C3%A4rkische-sparkasse"
+    },
+    "eab9a90ffea77146f176cf66": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-18T21:23:51.936639+00:00",
+      "last_seen": "2026-12-18T21:23:51.936639+00:00",
+      "notified": false,
+      "title": "Pharma Sales",
+      "url": "https://www.karriere.at/jobs/pharma-sales"
     },
     "eabf1c84cab9cae0ae1c92de": {
       "company_id": "infineon-at",
@@ -10015,6 +10047,14 @@
       "notified": false,
       "title": "Process & Software Consultant Grand Rapids, Michigan Sales Experienced Professionals",
       "url": "https://www.tgw-group.com/en/career/jobs/detail/process-software-consultant"
+    },
+    "f17c5b2081a7eb57815792cb": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-18T21:23:51.937206+00:00",
+      "last_seen": "2026-12-18T21:23:51.937206+00:00",
+      "notified": false,
+      "title": "Marketing Assistant in Wien und Umgebung",
+      "url": "https://www.karriere.at/jobs/marketing-assistant/wien-und-umgebung"
     },
     "f1a96a2bfcac9c7a74a809c7": {
       "company_id": "koenig-solutions",
@@ -10785,6 +10825,6 @@
       "url": "https://www.karriere.at/jobs/salzburg"
     }
   },
-  "last_run": "2026-12-18T17:00:56.294154+00:00",
+  "last_run": "2026-12-18T21:23:51.949628+00:00",
   "version": 1
 }
