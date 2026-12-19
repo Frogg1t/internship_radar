@@ -2520,6 +2520,14 @@
       "title": "Site Integration Tester Marchtrenk, Austria Installation / Commissioning Experienced Professionals",
       "url": "https://www.tgw-group.com/en/career/jobs/detail/site-integration-tester-2-128"
     },
+    "3905af4b0e79587e57d526fb": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-19T20:40:10.490294+00:00",
+      "last_seen": "2026-12-19T20:40:10.490294+00:00",
+      "notified": false,
+      "title": "Wiener Linien Data",
+      "url": "https://www.karriere.at/jobs/wiener-linien-data"
+    },
     "392a978062f977ee412d2a5d": {
       "company_id": "karriere-at-1",
       "first_seen": "2026-11-27T15:44:51.337478+00:00",
@@ -2631,6 +2639,14 @@
       "notified": false,
       "title": "Immobilienberater",
       "url": "https://www.karriere.at/jobs/immobilienberater"
+    },
+    "3dc6b7e186471d34bd9d9d55": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-19T20:40:10.490873+00:00",
+      "last_seen": "2026-12-19T20:40:10.490873+00:00",
+      "notified": false,
+      "title": "Mechatronik in Weinviertel",
+      "url": "https://www.karriere.at/jobs/mechatronik/weinviertel"
     },
     "3de303a8aa2d99ec21ab59c1": {
       "company_id": "koenig-solutions",
@@ -7712,6 +7728,14 @@
       "title": "SAP Senior Consultant mit Schwerpunkt ALM",
       "url": "https://jobs.koenig.solutions/o/sap-senior-consultant-mit-schwerpunkt-alm-7"
     },
+    "b77482bed957a99d2d403ddf": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-19T20:40:10.490690+00:00",
+      "last_seen": "2026-12-19T20:40:10.490690+00:00",
+      "notified": false,
+      "title": "Investor Relations Manager in Wien",
+      "url": "https://www.karriere.at/jobs/investor-relations-manager/wien"
+    },
     "b789e047905585106e0956e3": {
       "company_id": "fill",
       "first_seen": "2026-11-25T16:33:17.328481+00:00",
@@ -8151,6 +8175,14 @@
       "notified": false,
       "title": "Vorarlberg ,",
       "url": "https://www.karriere.at/jobs/vorarlberg"
+    },
+    "c14d2be73e46037da2a774b0": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-19T20:40:10.490081+00:00",
+      "last_seen": "2026-12-19T20:40:10.490081+00:00",
+      "notified": false,
+      "title": "Projektmanagement in Parndorf",
+      "url": "https://www.karriere.at/jobs/projektmanagement/parndorf"
     },
     "c154de8023fee8c094e239c1": {
       "company_id": "infineon-at",
@@ -10632,6 +10664,14 @@
       "title": "Staff Engineer - Wafer Technology & Device Development (f/m/div)",
       "url": "https://www.karriere.at/jobs/7898611"
     },
+    "f933f2de0c74e05197fcf695": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-19T20:40:10.490481+00:00",
+      "last_seen": "2026-12-19T20:40:10.490481+00:00",
+      "notified": false,
+      "title": "Ma 35 in Wien",
+      "url": "https://www.karriere.at/jobs/ma-35/wien"
+    },
     "f941de01306dbfb548d6a1df": {
       "company_id": "koenig-solutions",
       "first_seen": "2026-11-25T16:33:17.365306+00:00",
@@ -10969,6 +11009,6 @@
       "url": "https://www.karriere.at/jobs/salzburg"
     }
   },
-  "last_run": "2026-12-19T16:10:06.659867+00:00",
+  "last_run": "2026-12-19T20:40:10.502168+00:00",
   "version": 1
 }
