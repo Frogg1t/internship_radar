@@ -304,6 +304,14 @@
       "title": "Project Manager Focus Software Marchtrenk, Austria Development / Software / IT Experienced Professionals",
       "url": "https://www.tgw-group.com/en/career/jobs/detail/project-manager-focus-software-661"
     },
+    "069ba66e5134c13cdae57d28": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-19T16:10:06.651960+00:00",
+      "last_seen": "2026-12-19T16:10:06.651960+00:00",
+      "notified": false,
+      "title": "Reinigungskraft Raumpflegerin in Vorarlberg",
+      "url": "https://www.karriere.at/jobs/reinigungskraft-raumpflegerin/vorarlberg"
+    },
     "06a7e051dda5cd7c9247b0e8": {
       "company_id": "infineon-at",
       "first_seen": "2026-12-16T01:41:31.228934+00:00",
@@ -4784,6 +4792,14 @@
       "title": "Projektmanager*in Lüftungstechnik (m/w/d) Projektabwicklung | Gebäudetechnik | Montagekoordination ab € 3.900,- Wien Vollzeit",
       "url": "https://jobs.ivm.at/de/jobs/projektmanager-in-luftungstechnik-m-w-d"
     },
+    "72c47ea3568513bc1f7dc46b": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-19T16:10:06.652241+00:00",
+      "last_seen": "2026-12-19T16:10:06.652241+00:00",
+      "notified": false,
+      "title": "Produktion in Lienz",
+      "url": "https://www.karriere.at/jobs/produktion/lienz"
+    },
     "72d1fc12560f92329e840fe4": {
       "company_id": "tgw-logistics",
       "first_seen": "2026-11-25T16:33:17.502909+00:00",
@@ -4967,6 +4983,14 @@
       "notified": false,
       "title": "SAP Senior Consultant mit Schwerpunkt CX/CRM",
       "url": "https://jobs.koenig.solutions/o/sap-senior-consultant-mit-schwerpunkt-cxcrm-5"
+    },
+    "76c5ef39394dfb72d31290b5": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-19T16:10:06.652483+00:00",
+      "last_seen": "2026-12-19T16:10:06.652483+00:00",
+      "notified": false,
+      "title": "Fahrzeugbedarf",
+      "url": "https://www.karriere.at/jobs/fahrzeugbedarf"
     },
     "76ce0429d09ef76bca6f148e": {
       "company_id": "delfort",
@@ -5607,6 +5631,14 @@
       "notified": false,
       "title": "SAP Projektassistenz",
       "url": "https://jobs.koenig.solutions/o/sap-projektassistenz-1"
+    },
+    "82cb6f8d53854e965c898ee2": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-19T16:10:06.652119+00:00",
+      "last_seen": "2026-12-19T16:10:06.652119+00:00",
+      "notified": false,
+      "title": "20 Stunden in Gänserndorf (Bezirk)",
+      "url": "https://www.karriere.at/jobs/20-stunden/g%C3%A4nserndorf-bezirk"
     },
     "82d00a92bb3d0f10ba705e4e": {
       "company_id": "ivm",
@@ -8255,6 +8287,14 @@
       "notified": false,
       "title": "HKLS MSR Techniker",
       "url": "https://www.karriere.at/jobs/hkls-msr-techniker"
+    },
+    "c5a28177c0c796dda1b8100f": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-19T16:10:06.652368+00:00",
+      "last_seen": "2026-12-19T16:10:06.652368+00:00",
+      "notified": false,
+      "title": "Java in Korneuburg (Bezirk)",
+      "url": "https://www.karriere.at/jobs/java/korneuburg-bezirk"
     },
     "c5f847c8d2d1b71dc90a6184": {
       "company_id": "karriere-at-2",
@@ -10929,6 +10969,6 @@
       "url": "https://www.karriere.at/jobs/salzburg"
     }
   },
-  "last_run": "2026-12-19T11:09:53.284421+00:00",
+  "last_run": "2026-12-19T16:10:06.659867+00:00",
   "version": 1
 }
