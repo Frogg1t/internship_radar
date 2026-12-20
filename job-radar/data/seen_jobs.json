@@ -6480,6 +6480,14 @@
       "title": "Initiativ bewerben!",
       "url": "https://solvistas-gmbh.onlyfy.jobs/application/de/apply/02dnt7y387s8fs3fa5szk4l9spke5w9"
     },
+    "95e3fb875acda6c812e32a80": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-20T20:51:22.845469+00:00",
+      "last_seen": "2026-12-20T20:51:22.845469+00:00",
+      "notified": false,
+      "title": "Lamborghini",
+      "url": "https://www.karriere.at/jobs/lamborghini"
+    },
     "95f5c8eeb01641f1c7c36847": {
       "company_id": "karriere-at-2",
       "first_seen": "2026-12-17T21:35:32.192808+00:00",
@@ -6487,6 +6495,14 @@
       "notified": false,
       "title": "Python in Gleisdorf",
       "url": "https://www.karriere.at/jobs/python/gleisdorf"
+    },
+    "962d7bc3819c9f6251f0a085": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-20T20:51:22.845672+00:00",
+      "last_seen": "2026-12-20T20:51:22.845672+00:00",
+      "notified": false,
+      "title": "Manager in Asten",
+      "url": "https://www.karriere.at/jobs/manager/asten"
     },
     "9667410a838ca49d09b393b4": {
       "company_id": "bosch-at",
@@ -8784,6 +8800,14 @@
       "title": "HR Business Partner Operations (m/w/d) vor 6 Tagen veröffentlicht Gunskirchen ab 64.829,96 € jährlich",
       "url": "https://www.karriere.at/jobs/7887664"
     },
+    "cf4ef4a54c6228dba5eb05bc": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-20T20:51:22.846074+00:00",
+      "last_seen": "2026-12-20T20:51:22.846074+00:00",
+      "notified": false,
+      "title": "Spanisch in Vorarlberg",
+      "url": "https://www.karriere.at/jobs/spanisch/vorarlberg"
+    },
     "cf65ae44f854445b0b1a5928": {
       "company_id": "incert",
       "first_seen": "2026-11-25T16:33:17.338888+00:00",
@@ -9735,6 +9759,14 @@
       "notified": false,
       "title": "Software Engineer Controls Rohrdorf, Germany Installation / Commissioning Experienced Professionals",
       "url": "https://www.tgw-group.com/en/career/jobs/detail/software-engineer-controls-158"
+    },
+    "e503fa2cde3f897401c5014f": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-20T20:51:22.845871+00:00",
+      "last_seen": "2026-12-20T20:51:22.845871+00:00",
+      "notified": false,
+      "title": "IT Support in Steyr",
+      "url": "https://www.karriere.at/jobs/it-support/steyr"
     },
     "e50a6d30fb288323a76be862": {
       "company_id": "tgw-logistics",
@@ -10968,6 +11000,14 @@
       "title": "Swietelsky AG",
       "url": "https://www.karriere.at/f/swietelsky"
     },
+    "fdf796b0befd6b030c8ef6a4": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-20T20:51:22.845240+00:00",
+      "last_seen": "2026-12-20T20:51:22.845240+00:00",
+      "notified": false,
+      "title": "IT Techniker in Hartberg-Fürstenfeld (Bezirk)",
+      "url": "https://www.karriere.at/jobs/it-techniker/hartberg-f%C3%BCrstenfeld-bezirk"
+    },
     "fdf90b369bbdbbfe92953c28": {
       "company_id": "karriere-at-3",
       "first_seen": "2026-11-25T16:11:43.264642+00:00",
@@ -11089,6 +11129,6 @@
       "url": "https://www.karriere.at/jobs/salzburg"
     }
   },
-  "last_run": "2026-12-20T16:27:22.024472+00:00",
+  "last_run": "2026-12-20T20:51:22.858893+00:00",
   "version": 1
 }
