@@ -1048,6 +1048,14 @@
       "title": "Ferialpraktikum 2027 (w/m/div.)",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167656659"
     },
+    "146c4f345a838747870de511": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-24T22:17:23.691439+00:00",
+      "last_seen": "2026-12-24T22:17:23.691439+00:00",
+      "notified": false,
+      "title": "Ors in Tirol",
+      "url": "https://www.karriere.at/jobs/ors/tirol"
+    },
     "14bdfc67d4b8e5785914c85f": {
       "company_id": "tgw-logistics",
       "first_seen": "2026-11-25T16:33:17.488234+00:00",
@@ -3568,6 +3576,14 @@
       "title": "Fullstack AI Engineer (m/w/d)",
       "url": "https://www.karriere.at/jobs/10037894"
     },
+    "4e0616b71f28c6dbd31d2a30": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-24T22:17:23.691284+00:00",
+      "last_seen": "2026-12-24T22:17:23.691284+00:00",
+      "notified": false,
+      "title": "Verwaltung in Knittelfeld",
+      "url": "https://www.karriere.at/jobs/verwaltung/knittelfeld"
+    },
     "4e7920c72785f1637073a456": {
       "company_id": "karriere-at-2",
       "first_seen": "2026-11-26T01:15:49.246264+00:00",
@@ -4759,6 +4775,14 @@
       "notified": false,
       "title": "Marchtrenk ,",
       "url": "https://www.karriere.at/jobs/marchtrenk"
+    },
+    "68fb9ab499d1017e5c36d570": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-24T22:17:23.691642+00:00",
+      "last_seen": "2026-12-24T22:17:23.691642+00:00",
+      "notified": false,
+      "title": "Java in Wien 22. Bezirk (Donaustadt)",
+      "url": "https://www.karriere.at/jobs/java/wien-22-bezirk-donaustadt"
     },
     "6901582db58ec5871fe86c10": {
       "company_id": "ivm",
@@ -9120,6 +9144,14 @@
       "title": "Polier in Niederösterreich",
       "url": "https://www.karriere.at/jobs/polier/nieder%C3%B6sterreich"
     },
+    "c67fe6c11b2b5cf2db86079a": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-24T22:17:23.691482+00:00",
+      "last_seen": "2026-12-24T22:17:23.691482+00:00",
+      "notified": false,
+      "title": "Teamleiter in Vorchdorf",
+      "url": "https://www.karriere.at/jobs/teamleiter/vorchdorf"
+    },
     "c6acec1a6f9e14e5af067206": {
       "company_id": "karriere-at-2",
       "first_seen": "2026-12-17T17:42:07.582729+00:00",
@@ -11736,6 +11768,14 @@
       "title": "(Senior) Solutions Architect (w/m/d) Linz",
       "url": "https://www.fabasoft.com/de/karriere/jobs/senior-solutions-architect"
     },
+    "fb9a92b538101c26dbe80f50": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-24T22:17:23.691769+00:00",
+      "last_seen": "2026-12-24T22:17:23.691769+00:00",
+      "notified": false,
+      "title": "Bettelstudent",
+      "url": "https://www.karriere.at/jobs/bettelstudent"
+    },
     "fb9c6d125f85af2c3a777ee0": {
       "company_id": "bosch-at",
       "first_seen": "2026-12-22T22:35:53.763507+00:00",
@@ -11993,6 +12033,6 @@
       "url": "https://www.karriere.at/jobs/salzburg"
     }
   },
-  "last_run": "2026-12-24T12:54:22.742106+00:00",
+  "last_run": "2026-12-24T22:17:23.700541+00:00",
   "version": 1
 }
