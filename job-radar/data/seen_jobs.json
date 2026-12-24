@@ -5128,6 +5128,14 @@
       "title": "Lead - Software Engineer (Mechatronics) Pune, Maharastra, India Development / Software / IT Experienced Professionals",
       "url": "https://www.tgw-group.com/en/career/jobs/detail/lead-software-engineer-mechatronics-1362"
     },
+    "6fee974cdc01f6e3e7be9e01": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-24T12:54:22.727521+00:00",
+      "last_seen": "2026-12-24T12:54:22.727521+00:00",
+      "notified": false,
+      "title": "Landwirtschaft in Eisenstadt",
+      "url": "https://www.karriere.at/jobs/landwirtschaft/eisenstadt"
+    },
     "6ff0e099ac446405e195b350": {
       "company_id": "fill",
       "first_seen": "2026-12-11T22:35:01.689907+00:00",
@@ -7344,6 +7352,14 @@
       "title": "Validierungsingenieur:in (m/w/d) - RFI Labor",
       "url": "https://www.karriere.at/jobs/7894432"
     },
+    "9fa7e6e455f6e365dc2ae196": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-24T12:54:22.727746+00:00",
+      "last_seen": "2026-12-24T12:54:22.727746+00:00",
+      "notified": false,
+      "title": "Chemie in Flughafen Wien",
+      "url": "https://www.karriere.at/jobs/chemie/flughafen-wien"
+    },
     "9fa9db41493c69c66ae1a753": {
       "company_id": "karriere-at-1",
       "first_seen": "2026-11-27T15:44:51.337007+00:00",
@@ -7615,6 +7631,14 @@
       "notified": false,
       "title": "Maschinenbautechniker in Voitsberg (Bezirk)",
       "url": "https://www.karriere.at/jobs/maschinenbautechniker/voitsberg-bezirk"
+    },
+    "a6c805ed19e4c700e5de3cd4": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-24T12:54:22.726836+00:00",
+      "last_seen": "2026-12-24T12:54:22.726836+00:00",
+      "notified": false,
+      "title": "Untersiebenbrunn",
+      "url": "https://www.karriere.at/jobs/untersiebenbrunn"
     },
     "a6cd310edd0ec38aeaac4580": {
       "company_id": "brp-rotax",
@@ -8111,6 +8135,14 @@
       "notified": false,
       "title": "AI Platform Engineer (w/m/d)",
       "url": "https://www.karriere.at/jobs/10032514"
+    },
+    "b1b99eccc6a51bf8b25edadf": {
+      "company_id": "tgw-logistics",
+      "first_seen": "2026-12-24T12:54:22.704804+00:00",
+      "last_seen": "2026-12-24T12:54:22.704804+00:00",
+      "notified": false,
+      "title": "Technical Specialist - PLC Market Harborough, United Kingdom On Site Services Experienced Professionals",
+      "url": "https://www.tgw-group.com/en/career/jobs/detail/technical-specialist-plc-1349"
     },
     "b1be535067125180ec857d66": {
       "company_id": "tgw-logistics",
@@ -9608,6 +9640,14 @@
       "title": "Praktikum Hardware Erprobungsdatenverwaltung (w/m/div.)",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166387321"
     },
+    "d399f4bb9c75a64d488312f0": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-24T12:54:22.727285+00:00",
+      "last_seen": "2026-12-24T12:54:22.727285+00:00",
+      "notified": false,
+      "title": "Pilot in Linz",
+      "url": "https://www.karriere.at/jobs/pilot/linz"
+    },
     "d3a84d33de4d9d7c8bcecc26": {
       "company_id": "stiwa",
       "first_seen": "2026-11-25T16:33:17.408668+00:00",
@@ -9799,6 +9839,14 @@
       "notified": false,
       "title": "Mitarbeiter*in Vertriebsinnendienst (m/w/d) ab € 3.400,- Linz Vollzeit",
       "url": "https://jobs.ivm.at/de/jobs/mitarbeiter-in-vertriebsinnendienst-m-w-d-5c4b18b8-295b-4f4e-b7a6-1e35fb6b9a01"
+    },
+    "d7abc33e1aa7e5d30277647d": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-24T12:54:22.727069+00:00",
+      "last_seen": "2026-12-24T12:54:22.727069+00:00",
+      "notified": false,
+      "title": "Venture",
+      "url": "https://www.karriere.at/jobs/venture"
     },
     "d7d21ba6d15ac967f41b03aa": {
       "company_id": "ivm",
@@ -11945,6 +11993,6 @@
       "url": "https://www.karriere.at/jobs/salzburg"
     }
   },
-  "last_run": "2026-12-23T22:22:54.253934+00:00",
+  "last_run": "2026-12-24T12:54:22.742106+00:00",
   "version": 1
 }
