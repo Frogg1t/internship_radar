@@ -2896,6 +2896,14 @@
       "title": "Business Development Manager in Bregenz",
       "url": "https://www.karriere.at/jobs/business-development-manager/bregenz"
     },
+    "3f3d4cdd97774e5819f54701": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-25T22:16:48.413901+00:00",
+      "last_seen": "2026-12-25T22:16:48.984932+00:00",
+      "notified": true,
+      "title": "IT Berufseinsteiger in Graz",
+      "url": "https://www.karriere.at/jobs/it-berufseinsteiger/graz"
+    },
     "3f4b9745423b368a3ceb81b4": {
       "company_id": "infineon-at",
       "first_seen": "2026-11-25T16:33:17.344079+00:00",
@@ -3991,6 +3999,14 @@
       "notified": false,
       "title": "Mitarbeiter Rechnungswesen in Linz",
       "url": "https://www.karriere.at/jobs/mitarbeiter-rechnungswesen/linz"
+    },
+    "5624d8e8f7216da73d1217ed": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-25T22:16:48.414113+00:00",
+      "last_seen": "2026-12-25T22:16:48.414113+00:00",
+      "notified": false,
+      "title": "Büromanagement in Laakirchen",
+      "url": "https://www.karriere.at/jobs/b%C3%BCromanagement/laakirchen"
     },
     "565e38098a1b56eea903c838": {
       "company_id": "bosch-at",
@@ -5207,6 +5223,14 @@
       "notified": false,
       "title": "Knittelfeld ,",
       "url": "https://www.karriere.at/jobs/knittelfeld"
+    },
+    "70b5642141856e01a6515f8f": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-25T22:16:48.413447+00:00",
+      "last_seen": "2026-12-25T22:16:48.413447+00:00",
+      "notified": false,
+      "title": "Personalverrechnung in Enns",
+      "url": "https://www.karriere.at/jobs/personalverrechnung/enns"
     },
     "70ba394c81def0ab41e156e6": {
       "company_id": "tgw-logistics",
@@ -6823,6 +6847,14 @@
       "notified": false,
       "title": "IT (4)",
       "url": "https://delfortgroup.com/career/jobs?position=it"
+    },
+    "91347f5caad58d2c3c3f1416": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-25T22:16:48.413686+00:00",
+      "last_seen": "2026-12-25T22:16:48.413686+00:00",
+      "notified": false,
+      "title": "DGKP in Leoben (Bezirk)",
+      "url": "https://www.karriere.at/jobs/dgkp/leoben-bezirk"
     },
     "9143b85fc689a81619e3e640": {
       "company_id": "eurofunk",
@@ -12065,6 +12097,6 @@
       "url": "https://www.karriere.at/jobs/salzburg"
     }
   },
-  "last_run": "2026-12-25T12:45:50.070990+00:00",
+  "last_run": "2026-12-25T22:16:48.984980+00:00",
   "version": 1
 }
