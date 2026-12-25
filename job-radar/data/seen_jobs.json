@@ -832,6 +832,14 @@
       "title": "SHIFT LEADER (all gender)",
       "url": "https://career.alpla.com/de/jobs/austria/kammern-im-liesingtal/shift-leader-all-gender"
     },
+    "10a5b259c5517eff63948b4a": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-25T12:45:50.057942+00:00",
+      "last_seen": "2026-12-25T12:45:50.057942+00:00",
+      "notified": false,
+      "title": "Italienisch in Guntramsdorf",
+      "url": "https://www.karriere.at/jobs/italienisch/guntramsdorf"
+    },
     "10b2ca91cbfc35746e3768a5": {
       "company_id": "tgw-logistics",
       "first_seen": "2026-11-25T16:33:17.436731+00:00",
@@ -4152,6 +4160,14 @@
       "title": "Project Manager AMS IP Development (f/m/div)",
       "url": "https://www.karriere.at/jobs/7912730"
     },
+    "5a28b2a34571fb8b24df2539": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-25T12:45:50.057304+00:00",
+      "last_seen": "2026-12-25T12:45:50.057304+00:00",
+      "notified": false,
+      "title": "Liebherr Hausgeräte",
+      "url": "https://www.karriere.at/jobs/liebherr-hausger%C3%A4te"
+    },
     "5adee9e5bca8090434fdd045": {
       "company_id": "tgw-logistics",
       "first_seen": "2026-12-23T12:49:18.464251+00:00",
@@ -4247,6 +4263,14 @@
       "notified": false,
       "title": "SAP Senior Developer",
       "url": "https://jobs.koenig.solutions/o/sap-senior-developer-4"
+    },
+    "5d90b56a164388d0f1cd949e": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-25T12:45:50.057536+00:00",
+      "last_seen": "2026-12-25T12:45:50.057536+00:00",
+      "notified": false,
+      "title": "Assistenz in Salzkammergut",
+      "url": "https://www.karriere.at/jobs/assistenz/salzkammergut"
     },
     "5d937d8d7f181b7db139667d": {
       "company_id": "oberbank",
@@ -4711,6 +4735,14 @@
       "notified": false,
       "title": "Cloud Data Platform Engineer*",
       "url": "https://www.karriere.at/jobs/10038568"
+    },
+    "68261363ab05693c6f159076": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-25T12:45:50.057728+00:00",
+      "last_seen": "2026-12-25T12:45:50.057728+00:00",
+      "notified": false,
+      "title": "Scooter in Wien",
+      "url": "https://www.karriere.at/jobs/scooter/wien"
     },
     "685f08206b62ab1285d90b79": {
       "company_id": "fill",
@@ -12033,6 +12065,6 @@
       "url": "https://www.karriere.at/jobs/salzburg"
     }
   },
-  "last_run": "2026-12-24T22:17:23.700541+00:00",
+  "last_run": "2026-12-25T12:45:50.070990+00:00",
   "version": 1
 }
