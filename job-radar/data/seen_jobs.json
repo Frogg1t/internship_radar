@@ -320,6 +320,14 @@
       "title": "Salzburg (Stadt) ,",
       "url": "https://www.karriere.at/jobs/salzburg-stadt"
     },
+    "05f0bf82226fe8ed10d0ff9d": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-26T12:02:28.980321+00:00",
+      "last_seen": "2026-12-26T12:02:28.980321+00:00",
+      "notified": false,
+      "title": "React in Korneuburg",
+      "url": "https://www.karriere.at/jobs/react/korneuburg"
+    },
     "060b0c98c2c1b33abc8d80be": {
       "company_id": "karriere-at-1",
       "first_seen": "2026-11-25T16:11:43.236424+00:00",
@@ -2112,6 +2120,14 @@
       "title": "Resident Automation Technician II Kansas City, Kansas On Site Services Apprentices",
       "url": "https://www.tgw-group.com/en/career/jobs/detail/mechanical-maintenance-technician-2"
     },
+    "29e081df64464c7796112ee5": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-26T12:02:28.980000+00:00",
+      "last_seen": "2026-12-26T12:02:28.980000+00:00",
+      "notified": false,
+      "title": "Rechnungswesen in Tulln (Bezirk)",
+      "url": "https://www.karriere.at/jobs/rechnungswesen/tulln-bezirk"
+    },
     "2afece5ea39dc3eee77e3a99": {
       "company_id": "koenig-solutions",
       "first_seen": "2026-11-25T16:33:17.368939+00:00",
@@ -3544,6 +3560,14 @@
       "title": "Senior IT Infrastructure Engineer (m/w/d) - Monitoring",
       "url": "https://www.karriere.at/jobs/7927055"
     },
+    "4cd810e6ed7abe283a4d0f85": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-26T12:02:28.980460+00:00",
+      "last_seen": "2026-12-26T12:02:28.980460+00:00",
+      "notified": false,
+      "title": "Support in Wien",
+      "url": "https://www.karriere.at/jobs/support/wien"
+    },
     "4ce20013dfd81e4d40f8f8c6": {
       "company_id": "karriere-at-2",
       "first_seen": "2026-12-23T12:49:18.540517+00:00",
@@ -4407,6 +4431,14 @@
       "notified": false,
       "title": "Esg in Kalsdorf bei Graz",
       "url": "https://www.karriere.at/jobs/esg/kalsdorf-bei-graz"
+    },
+    "602a68dd98eb0dbb95d78938": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-26T12:02:28.980174+00:00",
+      "last_seen": "2026-12-26T12:02:28.980174+00:00",
+      "notified": false,
+      "title": "Vertriebsleiter in Salzburg-Umgebung (Bezirk)",
+      "url": "https://www.karriere.at/jobs/vertriebsleiter/salzburg-umgebung-bezirk"
     },
     "6030af1f7b9fac2ef016802f": {
       "company_id": "brp-rotax",
@@ -9184,6 +9216,14 @@
       "title": "Project Purchaser",
       "url": "https://www.karriere.at/jobs/project-purchaser"
     },
+    "c6493137eb45edea6e7ab189": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-26T12:02:28.979813+00:00",
+      "last_seen": "2026-12-26T12:02:28.979813+00:00",
+      "notified": false,
+      "title": "Personal Praktika in Wien",
+      "url": "https://www.karriere.at/jobs/personal-praktika/wien"
+    },
     "c6523cd1d290e961a82d088a": {
       "company_id": "karriere-at-2",
       "first_seen": "2026-12-09T19:33:33.568385+00:00",
@@ -12097,6 +12137,6 @@
       "url": "https://www.karriere.at/jobs/salzburg"
     }
   },
-  "last_run": "2026-12-25T22:16:48.984980+00:00",
+  "last_run": "2026-12-26T12:02:28.990296+00:00",
   "version": 1
 }
