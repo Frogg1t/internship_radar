@@ -1248,6 +1248,14 @@
       "title": "SAP Consultant mit Schwerpunkt Berechtigungen",
       "url": "https://jobs.koenig.solutions/o/sap-consultant-mit-schwerpunkt-berechtigungen-4"
     },
+    "18bf8c682cc201ea00e49f5d": {
+      "company_id": "karriere-at-1",
+      "first_seen": "2026-12-27T12:16:03.208858+00:00",
+      "last_seen": "2026-12-27T12:16:03.208858+00:00",
+      "notified": false,
+      "title": "Spezialist:in Data und KI (w/m/d)",
+      "url": "https://www.karriere.at/jobs/7931144"
+    },
     "18eaed578fe5c45daae3c1ab": {
       "company_id": "ivm",
       "first_seen": "2026-12-01T08:00:37.003851+00:00",
@@ -2616,6 +2624,14 @@
       "title": "6 Jobs",
       "url": "https://www.karriere.at/b/wirtschaftskammern-%C3%B6sterreichs"
     },
+    "33efef8c57e00641a97c0d2b": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-27T12:16:03.226566+00:00",
+      "last_seen": "2026-12-27T12:16:03.226566+00:00",
+      "notified": false,
+      "title": "Purchasing in Wien",
+      "url": "https://www.karriere.at/jobs/purchasing/wien"
+    },
     "3454f05ad073d82427202efd": {
       "company_id": "tgw-logistics",
       "first_seen": "2026-11-25T16:33:17.475384+00:00",
@@ -3791,6 +3807,14 @@
       "notified": false,
       "title": "6 Jobs",
       "url": "https://www.karriere.at/b/fill-gurten"
+    },
+    "50756f23905cea200559367e": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-27T12:16:03.226813+00:00",
+      "last_seen": "2026-12-27T12:16:03.226813+00:00",
+      "notified": false,
+      "title": "Business Data Analyst",
+      "url": "https://www.karriere.at/jobs/business-data-analyst"
     },
     "507945ea12fb00f1685cbff7": {
       "company_id": "koenig-solutions",
@@ -8024,6 +8048,14 @@
       "title": "Internship/Trainee/Thesis (2)",
       "url": "https://delfortgroup.com/career/jobs?position=internship-trainee-thesis"
     },
+    "ac8b6aa17a5a29b410ad4632": {
+      "company_id": "ivm",
+      "first_seen": "2026-12-27T12:16:03.070917+00:00",
+      "last_seen": "2026-12-27T12:16:03.070917+00:00",
+      "notified": false,
+      "title": "Systemadministrator*in Linux (m/w/d) ab € 3.900,- Linz Vollzeit",
+      "url": "https://jobs.ivm.at/de/jobs/systemadministrator-in-linux-m-w-d"
+    },
     "ac988f55112d72a47e28d6db": {
       "company_id": "eurofunk",
       "first_seen": "2026-11-25T16:33:17.319066+00:00",
@@ -8383,6 +8415,14 @@
       "notified": false,
       "title": "SDR/Vertriebsinnendienst Wels (m/w/d)",
       "url": "https://www.newvision.eu/karriere/sales/sdr-wels?hsLang=de"
+    },
+    "b49315234b871d6630a92790": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-27T12:16:03.227268+00:00",
+      "last_seen": "2026-12-27T12:16:03.227268+00:00",
+      "notified": false,
+      "title": "Assistentin in Ansfelden",
+      "url": "https://www.karriere.at/jobs/assistentin/ansfelden"
     },
     "b49e2a3dc309bfacce07ca7c": {
       "company_id": "infineon-at",
@@ -9175,6 +9215,14 @@
       "notified": false,
       "title": "Industriepraktikum - Hardware-Software-Design (Dual Study Kooperation FH)",
       "url": "https://www.karriere.at/jobs/7897909"
+    },
+    "c4b23fdefab98ee070466733": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-27T12:16:03.227045+00:00",
+      "last_seen": "2026-12-27T12:16:03.227045+00:00",
+      "notified": false,
+      "title": "Grafik Design in Wolfsberg",
+      "url": "https://www.karriere.at/jobs/grafik-design/wolfsberg"
     },
     "c50504a694c1e441ee54cc61": {
       "company_id": "tgw-logistics",
@@ -11712,6 +11760,14 @@
       "title": "Premedia GmbH",
       "url": "https://www.karriere.at/f/premedia"
     },
+    "f837e6e0c8bb6ac1fd9544ec": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-27T12:16:03.226349+00:00",
+      "last_seen": "2026-12-27T12:16:03.226349+00:00",
+      "notified": false,
+      "title": "Radiologie",
+      "url": "https://www.karriere.at/jobs/radiologie"
+    },
     "f83e842e6015c9e3bee00ce1": {
       "company_id": "koenig-solutions",
       "first_seen": "2026-11-25T16:33:17.356602+00:00",
@@ -12177,6 +12233,6 @@
       "url": "https://www.karriere.at/jobs/salzburg"
     }
   },
-  "last_run": "2026-12-26T21:10:33.527681+00:00",
+  "last_run": "2026-12-27T12:16:03.241642+00:00",
   "version": 1
 }
