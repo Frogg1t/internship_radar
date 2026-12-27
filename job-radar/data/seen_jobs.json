@@ -1496,6 +1496,14 @@
       "title": "Developer Market Harborough, United Kingdom | Kaunas, Lithuania Development / Software / IT Experienced Professionals",
       "url": "https://www.tgw-group.com/en/career/jobs/detail/developer-1423"
     },
+    "1dd01125ae98cc84bcc8e881": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-27T21:39:09.984626+00:00",
+      "last_seen": "2026-12-27T21:39:09.984626+00:00",
+      "notified": false,
+      "title": "Energie in Oberwart",
+      "url": "https://www.karriere.at/jobs/energie/oberwart"
+    },
     "1df8e3d221190f08ced1b418": {
       "company_id": "karriere-at-2",
       "first_seen": "2026-12-07T17:44:12.618102+00:00",
@@ -3351,6 +3359,14 @@
       "notified": false,
       "title": "Solutions Designer - Retrofit Mölndal, Sweden Engineering Experienced Professionals",
       "url": "https://www.tgw-group.com/en/career/jobs/detail/solutions-designer-retrofit-1399"
+    },
+    "46c26ba181fd097ae476e6ee": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-27T21:39:09.984024+00:00",
+      "last_seen": "2026-12-27T21:39:09.984024+00:00",
+      "notified": false,
+      "title": "Consultant in Murtal (Bezirk)",
+      "url": "https://www.karriere.at/jobs/consultant/murtal-bezirk"
     },
     "471531262cd84dd89640d8a9": {
       "company_id": "koenig-solutions",
@@ -5479,6 +5495,14 @@
       "notified": false,
       "title": "Job World GmbH",
       "url": "https://www.karriere.at/f/job-world"
+    },
+    "74c0a55013204077ba9b7804": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-27T21:39:09.984434+00:00",
+      "last_seen": "2026-12-27T21:39:09.984434+00:00",
+      "notified": false,
+      "title": "BKS Bank",
+      "url": "https://www.karriere.at/jobs/bks-bank"
     },
     "74d36094fc57760421074eed": {
       "company_id": "bosch-at",
@@ -10048,6 +10072,14 @@
       "title": "Mitarbeiter*in Vertriebsinnendienst (m/w/d) ab € 3.400,- Linz Vollzeit",
       "url": "https://jobs.ivm.at/de/jobs/mitarbeiter-in-vertriebsinnendienst-m-w-d-5c4b18b8-295b-4f4e-b7a6-1e35fb6b9a01"
     },
+    "d7884880748ac0f212f3ad48": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-27T21:39:09.984312+00:00",
+      "last_seen": "2026-12-27T21:39:09.984312+00:00",
+      "notified": false,
+      "title": "ZETA GmbH in Wien",
+      "url": "https://www.karriere.at/jobs/zeta/wien"
+    },
     "d7abc33e1aa7e5d30277647d": {
       "company_id": "karriere-at-2",
       "first_seen": "2026-12-24T12:54:22.727069+00:00",
@@ -12136,6 +12168,14 @@
       "title": "HEAD OF DATENBANK MANAGEMENT & BUSINESS INTELLIGENCE (m/w/d)",
       "url": "https://chancen.eurofunk.com/HEAD-OF-DATENBANK-MANAGEMENT-BUSINESS-INTELLIGENCE-mwd-de-j401.html"
     },
+    "fe769fb5098c2c97af643637": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-27T21:39:09.984182+00:00",
+      "last_seen": "2026-12-27T21:39:09.984182+00:00",
+      "notified": false,
+      "title": "Generali in Tirol",
+      "url": "https://www.karriere.at/jobs/generali/tirol"
+    },
     "fed0ae801fc0b5f236de5373": {
       "company_id": "tgw-logistics",
       "first_seen": "2026-11-25T16:33:17.441194+00:00",
@@ -12233,6 +12273,6 @@
       "url": "https://www.karriere.at/jobs/salzburg"
     }
   },
-  "last_run": "2026-12-27T12:16:03.241642+00:00",
+  "last_run": "2026-12-27T21:39:09.993751+00:00",
   "version": 1
 }
