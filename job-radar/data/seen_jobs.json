@@ -2392,6 +2392,14 @@
       "title": "Sommerpraktikum 2027",
       "url": "https://www.karriere.at/jobs/7903976"
     },
+    "2e2c920d125b2f27ab471072": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-29T01:20:47.953969+00:00",
+      "last_seen": "2026-12-29T01:20:47.953969+00:00",
+      "notified": false,
+      "title": "Chirurg in Wien",
+      "url": "https://www.karriere.at/jobs/chirurg/wien"
+    },
     "2e42968df1b46f27551c60ee": {
       "company_id": "ivm",
       "first_seen": "2026-11-25T16:11:43.229463+00:00",
@@ -4088,6 +4096,14 @@
       "title": "DGKP in Bruck an der Leitha (Bezirk)",
       "url": "https://www.karriere.at/jobs/dgkp/bruck-an-der-leitha-bezirk"
     },
+    "54ac678fbd79145efa1d3ef5": {
+      "company_id": "ivm",
+      "first_seen": "2026-12-29T01:20:47.845475+00:00",
+      "last_seen": "2026-12-29T01:20:47.845475+00:00",
+      "notified": false,
+      "title": "HKLS-Techniker*in (m/w/d) ab € 2.500,- Wien Vollzeit",
+      "url": "https://jobs.ivm.at/de/jobs/hkls-techniker-in-m-w-d-3512d98a-5884-4f25-8663-2fae4750fde3"
+    },
     "54f969e8c1797ca5a34596d6": {
       "company_id": "karriere-at-2",
       "first_seen": "2026-11-26T01:15:49.249957+00:00",
@@ -5079,6 +5095,14 @@
       "notified": false,
       "title": "Senior Project Manager for DCDC Modules (f/m/div)",
       "url": "https://www.karriere.at/jobs/7919006"
+    },
+    "6af9df3261f31a715115a520": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-29T01:20:47.953637+00:00",
+      "last_seen": "2026-12-29T01:20:47.953637+00:00",
+      "notified": false,
+      "title": "Tourismus in St. Pölten-Land (Bezirk)",
+      "url": "https://www.karriere.at/jobs/tourismus/st-p%C3%B6lten-land-bezirk"
     },
     "6b74fef3f9034f71613ee48b": {
       "company_id": "eurofunk",
@@ -8896,6 +8920,14 @@
       "title": "Controls Commissioning Technician Grand Rapids, Michigan Installation / Commissioning Experienced Professionals",
       "url": "https://www.tgw-group.com/en/career/jobs/detail/controls-commissioning-technician"
     },
+    "b95df4eaa950761ac57e8d4a": {
+      "company_id": "ivm",
+      "first_seen": "2026-12-29T01:20:47.845696+00:00",
+      "last_seen": "2026-12-29T01:20:47.845696+00:00",
+      "notified": false,
+      "title": "Projektleiter*in HKLS (m/w/d) Großbauprojekte | Ausführung ab € 4.000,- Wien Vollzeit",
+      "url": "https://jobs.ivm.at/de/jobs/projektleiter-in-hkls-m-w-d-32c9d67d-7f7a-4f52-a435-5f56a9f42796"
+    },
     "b9a343eede8f1298e9a9e289": {
       "company_id": "karriere-at-3",
       "first_seen": "2026-12-18T11:42:42.338676+00:00",
@@ -8927,6 +8959,14 @@
       "notified": false,
       "title": "Adecco Personalbereitstellungs GmbH",
       "url": "https://www.karriere.at/f/adecco-personalbereitstellungs-gmbh"
+    },
+    "ba47b9ac2e0793c6db6d91e4": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-29T01:20:47.953818+00:00",
+      "last_seen": "2026-12-29T01:20:47.953818+00:00",
+      "notified": false,
+      "title": "Projektleiter in Mattighofen",
+      "url": "https://www.karriere.at/jobs/projektleiter/mattighofen"
     },
     "bb0f147d7471c98786b3732a": {
       "company_id": "koenig-solutions",
@@ -12048,6 +12088,14 @@
       "title": "Staff Specialist Data Analytics Engineering (f/m/div)",
       "url": "https://www.karriere.at/jobs/7922072"
     },
+    "f9b71e011ddebc1d47478ccc": {
+      "company_id": "fabasoft",
+      "first_seen": "2026-12-29T01:20:47.824631+00:00",
+      "last_seen": "2026-12-29T01:20:47.824631+00:00",
+      "notified": false,
+      "title": "Customer Success Manager:in - Public Sector (w/m/d) Bern",
+      "url": "https://www.fabasoft.com/de/karriere/jobs/customer-success-managerin-public-sector"
+    },
     "fac0c859913f60c06276820f": {
       "company_id": "stiwa",
       "first_seen": "2026-11-25T16:33:17.409681+00:00",
@@ -12401,6 +12449,6 @@
       "url": "https://www.karriere.at/jobs/salzburg"
     }
   },
-  "last_run": "2026-12-28T14:58:57.179969+00:00",
+  "last_run": "2026-12-29T01:20:47.963631+00:00",
   "version": 1
 }
