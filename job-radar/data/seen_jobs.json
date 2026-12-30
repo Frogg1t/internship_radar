@@ -2792,6 +2792,14 @@
       "title": "Logistik-Koordinator*in (m/w/d) Logistik | Supply Chain ab € 2.510,- Schladming Vollzeit",
       "url": "https://jobs.ivm.at/de/jobs/logistik-koordinator-in-m-w-d-logistik-supply-chain"
     },
+    "37918e1af298c172088c8409": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-30T23:02:25.891511+00:00",
+      "last_seen": "2026-12-30T23:02:25.891511+00:00",
+      "notified": false,
+      "title": "Group 4 in Kärnten",
+      "url": "https://www.karriere.at/jobs/group-4/k%C3%A4rnten"
+    },
     "38231ac158538a6c3955fa05": {
       "company_id": "infineon-at",
       "first_seen": "2026-12-23T22:22:53.693925+00:00",
@@ -4344,6 +4352,14 @@
       "title": "Dynatrace Austria GmbH",
       "url": "https://www.karriere.at/f/dynatrace"
     },
+    "58df64191d823cf264049ca0": {
+      "company_id": "karriere-at-3",
+      "first_seen": "2026-12-30T23:02:25.894582+00:00",
+      "last_seen": "2026-12-30T23:02:25.894582+00:00",
+      "notified": false,
+      "title": "Mitarbeiter*in Informations- und Datensicherheit",
+      "url": "https://www.karriere.at/jobs/7933916"
+    },
     "591be8dbe2c265cdae6683e0": {
       "company_id": "karriere-at-2",
       "first_seen": "2026-12-18T11:42:42.329246+00:00",
@@ -5607,6 +5623,14 @@
       "notified": false,
       "title": "Windischgarsten",
       "url": "https://www.karriere.at/jobs/windischgarsten"
+    },
+    "733401905a9351a6d5d6b3b8": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-30T23:02:25.891690+00:00",
+      "last_seen": "2026-12-30T23:02:25.891690+00:00",
+      "notified": false,
+      "title": "Travel Manager in Graz",
+      "url": "https://www.karriere.at/jobs/travel-manager/graz"
     },
     "7355f9914c6fb0b2adb3f558": {
       "company_id": "karriere-at-2",
@@ -8472,6 +8496,14 @@
       "title": "Innsbruck ,",
       "url": "https://www.karriere.at/jobs/innsbruck"
     },
+    "af38ede8c36321af65b19972": {
+      "company_id": "oberbank",
+      "first_seen": "2026-12-30T23:02:25.804717+00:00",
+      "last_seen": "2026-12-30T23:02:26.324963+00:00",
+      "notified": true,
+      "title": "Jobdetails anzeigen",
+      "url": "https://www.oberbank.at/jobs/praktikant-in-im-treasury-vollzeit-18514"
+    },
     "af5cd3676fd909e86bfbc3b0": {
       "company_id": "tgw-logistics",
       "first_seen": "2026-11-25T16:33:17.469313+00:00",
@@ -9888,6 +9920,14 @@
       "title": "Eventtechnik",
       "url": "https://www.karriere.at/jobs/eventtechnik"
     },
+    "cc501461ae49ee2810e5e1c2": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-30T23:02:25.891860+00:00",
+      "last_seen": "2026-12-30T23:02:25.891860+00:00",
+      "notified": false,
+      "title": "Reservation Manager in Wien",
+      "url": "https://www.karriere.at/jobs/reservation-manager/wien"
+    },
     "cc6d64791142d084f8eec17d": {
       "company_id": "stiwa",
       "first_seen": "2026-11-25T16:33:17.410397+00:00",
@@ -9927,6 +9967,14 @@
       "notified": false,
       "title": "Head of Sales in Kärnten",
       "url": "https://www.karriere.at/jobs/head-of-sales/k%C3%A4rnten"
+    },
+    "cd7af264217c039560c66f03": {
+      "company_id": "oberbank",
+      "first_seen": "2026-12-30T23:02:25.805132+00:00",
+      "last_seen": "2026-12-30T23:02:26.324980+00:00",
+      "notified": true,
+      "title": "Jobdetails anzeigen",
+      "url": "https://www.oberbank.at/jobs/praktikant-in-portal-hotline-oberbank-service-gmbh-teilzeit-mind-30h-oder-vollzeit-18513"
     },
     "cd7ebdde1a6649790790d5ca": {
       "company_id": "fill",
@@ -10167,6 +10215,14 @@
       "notified": true,
       "title": "Praktikum Hardware Erprobungsdatenverwaltung (w/m/div.)",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166387321"
+    },
+    "d383b5f298d3735f1a8abffd": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-30T23:02:25.892024+00:00",
+      "last_seen": "2026-12-30T23:02:25.892024+00:00",
+      "notified": false,
+      "title": "Büro in Lenzing",
+      "url": "https://www.karriere.at/jobs/b%C3%BCro/lenzing"
     },
     "d399f4bb9c75a64d488312f0": {
       "company_id": "karriere-at-2",
@@ -12617,6 +12673,6 @@
       "url": "https://www.karriere.at/jobs/salzburg"
     }
   },
-  "last_run": "2026-12-30T13:17:46.194856+00:00",
+  "last_run": "2026-12-30T23:02:26.325010+00:00",
   "version": 1
 }
