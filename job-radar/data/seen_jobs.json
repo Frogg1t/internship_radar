@@ -2776,6 +2776,14 @@
       "title": "Data Management Specialist (m/w/d)",
       "url": "https://www.karriere.at/jobs/7902949"
     },
+    "35b69adf55cd462901f552a9": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-31T22:55:02.660149+00:00",
+      "last_seen": "2026-12-31T22:55:03.040259+00:00",
+      "notified": true,
+      "title": "Junior Event Manager",
+      "url": "https://www.karriere.at/jobs/junior-event-manager"
+    },
     "376d831829eef6f0ec32b1e3": {
       "company_id": "tgw-logistics",
       "first_seen": "2026-11-25T16:33:17.410617+00:00",
@@ -4760,6 +4768,14 @@
       "title": "(Senior) AI Solutions Engineer (w/m/d)",
       "url": "https://www.karriere.at/jobs/10038824"
     },
+    "624978d94c1cc2e7c6cc4acd": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-31T22:55:02.660875+00:00",
+      "last_seen": "2026-12-31T22:55:02.660875+00:00",
+      "notified": false,
+      "title": "Zulassungsstelle KFZ",
+      "url": "https://www.karriere.at/jobs/zulassungsstelle-kfz"
+    },
     "6272ba046ad8bce8598c2cc6": {
       "company_id": "karriere-at-3",
       "first_seen": "2026-11-25T16:11:43.262904+00:00",
@@ -5247,6 +5263,14 @@
       "notified": false,
       "title": "SAP Software Development Architect",
       "url": "https://jobs.koenig.solutions/o/sap-software-development-architect-1"
+    },
+    "6c282ec839453bf3c9b205bf": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-31T22:55:02.660415+00:00",
+      "last_seen": "2026-12-31T22:55:02.660415+00:00",
+      "notified": false,
+      "title": "Managing Consultant in Wien",
+      "url": "https://www.karriere.at/jobs/managing-consultant/wien"
     },
     "6c2dbdce00f9636017d0e9e2": {
       "company_id": "koenig-solutions",
@@ -9944,6 +9968,14 @@
       "title": "IT Consultant - Fabasoft Approve (w/m/d) Linz",
       "url": "https://www.fabasoft.com/de/karriere/jobs/it-consultant-fabasoft-approve"
     },
+    "cbbb2f126c0ae1c54483ebe7": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-31T22:55:02.661129+00:00",
+      "last_seen": "2026-12-31T22:55:02.661129+00:00",
+      "notified": false,
+      "title": "Juristin in Mödling (Bezirk)",
+      "url": "https://www.karriere.at/jobs/juristin/m%C3%B6dling-bezirk"
+    },
     "cbc036300499058e38e3bc52": {
       "company_id": "karriere-at-2",
       "first_seen": "2026-12-14T23:44:05.005383+00:00",
@@ -11327,6 +11359,14 @@
       "notified": false,
       "title": "Maintenance (5)",
       "url": "https://delfortgroup.com/career/jobs?position=maintenance"
+    },
+    "e66356b8e26e9d5fe8776358": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2026-12-31T22:55:02.660651+00:00",
+      "last_seen": "2026-12-31T22:55:02.660651+00:00",
+      "notified": false,
+      "title": "Gesundheits Krankenpflege",
+      "url": "https://www.karriere.at/jobs/gesundheits-krankenpflege"
     },
     "e67cbd41cddc6d4ad921ee6f": {
       "company_id": "fabasoft",
@@ -12753,6 +12793,6 @@
       "url": "https://www.karriere.at/jobs/salzburg"
     }
   },
-  "last_run": "2026-12-31T13:36:37.711470+00:00",
+  "last_run": "2026-12-31T22:55:03.040304+00:00",
   "version": 1
 }
