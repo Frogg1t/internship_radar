@@ -1128,6 +1128,14 @@
       "title": "SAP Senior Consultant mit Schwerpunkt PP",
       "url": "https://jobs.koenig.solutions/o/sap-senior-consultant-mit-schwerpunkt-pp-5"
     },
+    "154c116fd0d3eafe6bb0656d": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2027-01-01T22:58:47.787470+00:00",
+      "last_seen": "2027-01-01T22:58:47.787470+00:00",
+      "notified": false,
+      "title": "Spanisch in Wien",
+      "url": "https://www.karriere.at/jobs/spanisch/wien"
+    },
     "15a70fd5df664dd7a7c4d4de": {
       "company_id": "karriere-at-2",
       "first_seen": "2026-11-25T16:11:43.247228+00:00",
@@ -2543,6 +2551,14 @@
       "notified": false,
       "title": "Cloud Data Platform Engineer (m/w/d)",
       "url": "https://www.karriere.at/jobs/10038618"
+    },
+    "30b69af64995855755bb18fe": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2027-01-01T22:58:47.787242+00:00",
+      "last_seen": "2027-01-01T22:58:47.787242+00:00",
+      "notified": false,
+      "title": "Personal in Bruck an der Leitha",
+      "url": "https://www.karriere.at/jobs/personal/bruck-an-der-leitha"
     },
     "30d6e933ff23a196894f2ba2": {
       "company_id": "ivm",
@@ -5024,6 +5040,14 @@
       "title": "Initiativbewerbung Lokal Oben",
       "url": "https://www.fill.co.at/de/karriere/entdecke-deinen-job-bei-fill/initiativbewerbung-lokal-oben"
     },
+    "671b7ba79e2154ad85596c31": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2027-01-01T22:58:47.787108+00:00",
+      "last_seen": "2027-01-01T22:58:47.787108+00:00",
+      "notified": false,
+      "title": "Backoffice in Wien 2. Bezirk (Leopoldstadt)",
+      "url": "https://www.karriere.at/jobs/backoffice/wien-2-bezirk-leopoldstadt"
+    },
     "67470ffe2c774d375ecfc140": {
       "company_id": "karriere-at-2",
       "first_seen": "2026-11-26T15:55:44.307646+00:00",
@@ -6111,6 +6135,14 @@
       "notified": false,
       "title": "Solution Engineer Automation (m/w/d)",
       "url": "https://www.karriere.at/jobs/7907762"
+    },
+    "78f78eeda1484c49adf27d60": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2027-01-01T22:58:47.786939+00:00",
+      "last_seen": "2027-01-01T22:58:47.786939+00:00",
+      "notified": false,
+      "title": "Personalentwicklung in Braunau am Inn",
+      "url": "https://www.karriere.at/jobs/personalentwicklung/braunau-am-inn"
     },
     "79245d1b4c46f011094ecab8": {
       "company_id": "karriere-at-2",
@@ -10312,6 +10344,14 @@
       "title": "Process Technician - EBM",
       "url": "https://career.alpla.com/en/jobs/south-africa/durban/process-technician-ebm"
     },
+    "d1d635d277c81ab7bff38a6d": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2027-01-01T22:58:47.787353+00:00",
+      "last_seen": "2027-01-01T22:58:47.787353+00:00",
+      "notified": false,
+      "title": "Nebenjob",
+      "url": "https://www.karriere.at/jobs/nebenjob"
+    },
     "d200a6258662d8d142f91873": {
       "company_id": "fill",
       "first_seen": "2026-12-10T21:32:52.561987+00:00",
@@ -12865,6 +12905,6 @@
       "url": "https://www.karriere.at/jobs/salzburg"
     }
   },
-  "last_run": "2027-01-01T14:04:18.823132+00:00",
+  "last_run": "2027-01-01T22:58:47.793501+00:00",
   "version": 1
 }
