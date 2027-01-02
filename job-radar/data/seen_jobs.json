@@ -1784,6 +1784,14 @@
       "title": "Hainzl Industriesysteme GmbH",
       "url": "https://www.karriere.at/f/hainzl-industriesysteme"
     },
+    "21db1943db177b50f7c7c669": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2027-01-02T12:44:54.718159+00:00",
+      "last_seen": "2027-01-02T12:44:54.718159+00:00",
+      "notified": false,
+      "title": "Tourismus in Vöcklabruck (Bezirk)",
+      "url": "https://www.karriere.at/jobs/tourismus/v%C3%B6cklabruck-bezirk"
+    },
     "21e5e56ddc4fd46616b2ac13": {
       "company_id": "fabasoft",
       "first_seen": "2026-11-25T16:33:17.325223+00:00",
@@ -6128,6 +6136,14 @@
       "title": "Sales Account Executive in Stuttgart",
       "url": "https://www.newvision.eu/karriere/sales/sae-stuttgart"
     },
+    "78bbda7eea00ff27d7132a07": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2027-01-02T12:44:54.717964+00:00",
+      "last_seen": "2027-01-02T12:44:54.717964+00:00",
+      "notified": false,
+      "title": "Vollzeit in Wolkersdorf im Weinviertel",
+      "url": "https://www.karriere.at/jobs/vollzeit/wolkersdorf-im-weinviertel"
+    },
     "78e4783bd1bc78b764d0ca10": {
       "company_id": "karriere-at-2",
       "first_seen": "2026-11-29T14:40:45.897016+00:00",
@@ -6727,6 +6743,14 @@
       "notified": false,
       "title": "Energie in Neunkirchen (Bezirk)",
       "url": "https://www.karriere.at/jobs/energie/neunkirchen-bezirk"
+    },
+    "8446ea302b1495058aacb26c": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2027-01-02T12:44:54.717773+00:00",
+      "last_seen": "2027-01-02T12:44:54.717773+00:00",
+      "notified": false,
+      "title": "Financial Controller in Oberösterreich",
+      "url": "https://www.karriere.at/jobs/financial-controller/ober%C3%B6sterreich"
     },
     "848444e022c87ff59678aff6": {
       "company_id": "karriere-at-1",
@@ -7711,6 +7735,14 @@
       "notified": false,
       "title": "Full-Stack Entwickler*in C#/.NET (m/w/d) ab € 3.500,- Südliches Wien Vollzeit",
       "url": "https://jobs.ivm.at/de/jobs/full-stack-entwickler-in-c-net-m-w-d-cf26383c-c752-49c7-97f6-a9afdaf0c66d"
+    },
+    "9a6c050b992dcbfee32c2af5": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2027-01-02T12:44:54.718346+00:00",
+      "last_seen": "2027-01-02T12:44:54.718346+00:00",
+      "notified": false,
+      "title": "Online Marketing Manager in Steiermark",
+      "url": "https://www.karriere.at/jobs/online-marketing-manager/steiermark"
     },
     "9a7de5d5e83308ce37748bfc": {
       "company_id": "brp-rotax",
@@ -9071,6 +9103,14 @@
       "notified": false,
       "title": "SAP Senior Consultant mit Schwerpunkt ALM",
       "url": "https://jobs.koenig.solutions/o/sap-senior-consultant-mit-schwerpunkt-alm-7"
+    },
+    "b7667458f3dac8ce36ab3a77": {
+      "company_id": "karriere-at-2",
+      "first_seen": "2027-01-02T12:44:54.717557+00:00",
+      "last_seen": "2027-01-02T12:44:54.717557+00:00",
+      "notified": false,
+      "title": "Parlament in Wien",
+      "url": "https://www.karriere.at/jobs/parlament/wien"
     },
     "b7671ea4d3c385313a1ed2ad": {
       "company_id": "bosch-at",
@@ -12905,6 +12945,6 @@
       "url": "https://www.karriere.at/jobs/salzburg"
     }
   },
-  "last_run": "2027-01-01T22:58:47.793501+00:00",
+  "last_run": "2027-01-02T12:44:54.726694+00:00",
   "version": 1
 }
